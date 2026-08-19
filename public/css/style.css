@@ -1,0 +1,283 @@
+/* =========================================
+   CAMPUSLOOP - PROFESSIONAL PLATFORM UI (FULL)
+   ========================================= */
+
+:root {
+    --bg-color: #f3f4f6;          
+    --card-bg: #ffffff;           
+    --primary-color: #0f172a;     
+    --primary-hover: #1e293b;     
+    --accent-color: #2563eb;      
+    --accent-hover: #1d4ed8;
+    --text-main: #111827;         
+    --text-muted: #6b7280;        
+    --border-color: #e5e7eb;      
+    --border-radius: 12px;        
+    --shadow-sm: 0 1px 2px 0 rgba(0, 0, 0, 0.05);
+    --shadow-md: 0 4px 6px -1px rgba(0, 0, 0, 0.1);
+}
+
+* { box-sizing: border-box; margin: 0; padding: 0; font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif; }
+
+body { background-color: var(--bg-color); color: var(--text-main); }
+
+/* =========================================
+   1. AUTHENTICATION PAGE (LOGIN/REGISTER)
+   ========================================= */
+.auth-container {
+    background-color: var(--card-bg);
+    padding: 40px;
+    border-radius: var(--border-radius);
+    width: 100%;
+    max-width: 420px;
+    box-shadow: var(--shadow-md);
+    margin: 80px auto;
+    border: 1px solid var(--border-color);
+}
+
+.auth-container h1 {
+    color: var(--primary-color);
+    text-align: center;
+    margin-bottom: 10px;
+    font-size: 2.2rem;
+    font-weight: 800;
+    letter-spacing: -0.5px;
+}
+
+.auth-container p.subtitle {
+    text-align: center;
+    color: var(--text-muted);
+    margin-bottom: 30px;
+    font-size: 0.95rem;
+}
+
+.form-group { margin-bottom: 20px; }
+
+.form-group label {
+    display: block;
+    margin-bottom: 8px;
+    font-size: 0.9rem;
+    font-weight: 600;
+    color: var(--text-main);
+}
+
+.form-group input, .form-group select {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid var(--border-color);
+    border-radius: 8px;
+    background-color: #f9fafb;
+    color: var(--text-main);
+    font-size: 1rem;
+    outline: none;
+    transition: all 0.2s ease;
+}
+
+.form-group input:focus, .form-group select:focus {
+    border-color: var(--accent-color);
+    box-shadow: 0 0 0 3px rgba(37, 99, 235, 0.2);
+    background-color: #fff;
+}
+
+button.primary-btn {
+    width: 100%;
+    padding: 12px;
+    background-color: var(--accent-color);
+    color: #ffffff;
+    border: none;
+    border-radius: 8px;
+    font-size: 1rem;
+    font-weight: 600;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    margin-top: 10px;
+}
+
+button.primary-btn:hover {
+    background-color: var(--accent-hover);
+    transform: translateY(-1px);
+    box-shadow: var(--shadow-md);
+}
+
+.toggle-form {
+    text-align: center;
+    margin-top: 20px;
+    font-size: 0.9rem;
+    color: var(--text-muted);
+}
+
+.toggle-form span {
+    color: var(--accent-color);
+    cursor: pointer;
+    font-weight: 600;
+}
+
+.toggle-form span:hover { text-decoration: underline; }
+
+.hidden { display: none; }
+
+.error-message {
+    background-color: #fee2e2;
+    color: #ef4444;
+    padding: 10px;
+    border-radius: 8px;
+    text-align: center;
+    margin-bottom: 15px;
+    font-size: 0.9rem;
+    display: none;
+}
+
+/* =========================================
+   2. FEED PLATFORM UI (The Professional Look)
+   ========================================= */
+
+/* --- COMMON COMPONENTS --- */
+.avatar {
+    width: 40px; height: 40px;
+    border-radius: 50%;
+    background-color: var(--primary-color);
+    color: white;
+    display: flex; justify-content: center; align-items: center;
+    font-weight: bold; font-size: 1.1rem;
+    flex-shrink: 0;
+}
+.large-avatar { width: 50px; height: 50px; font-size: 1.3rem; background-color: var(--accent-color); }
+.nav-avatar { width: 32px; height: 32px; font-size: 0.9rem; }
+
+.secondary-btn {
+    background-color: transparent; color: var(--text-muted);
+    border: 1px solid var(--border-color); border-radius: 20px; padding: 6px 15px;
+    font-weight: 600; cursor: pointer; transition: 0.2s ease;
+}
+.secondary-btn:hover { background-color: #f3f4f6; color: var(--text-main); }
+
+/* --- NAVBAR --- */
+.navbar {
+    background: #ffffff; padding: 10px 5%;
+    display: flex; justify-content: space-between; align-items: center;
+    border-bottom: 1px solid var(--border-color);
+    position: sticky; top: 0; z-index: 100; box-shadow: var(--shadow-sm);
+}
+.nav-left { display: flex; align-items: center; gap: 30px; }
+.navbar h2 { color: var(--primary-color); margin: 0; font-weight: 800; letter-spacing: -0.5px; }
+.search-bar {
+    display: flex; align-items: center; background-color: #f3f4f6;
+    padding: 8px 15px; border-radius: 20px; width: 300px;
+}
+.search-bar input { border: none; background: transparent; outline: none; margin-left: 10px; width: 100%; color: var(--text-main); font-size: 0.9rem; }
+.nav-links { display: flex; gap: 20px; align-items: center; font-weight: 500; }
+.nav-user-info { display: flex; align-items: center; gap: 10px; font-size: 0.95rem; font-weight: 600; }
+
+/* --- MAIN LAYOUT --- */
+.container {
+    display: grid; grid-template-columns: 260px 1fr 300px; gap: 24px;
+    max-width: 1200px; margin: 24px auto; padding: 0 20px; align-items: start;
+}
+
+.sidebar, .trending, .create-post-box, .post-card {
+    background-color: var(--card-bg);
+    border-radius: var(--border-radius);
+    box-shadow: var(--shadow-sm);
+    border: 1px solid var(--border-color);
+}
+
+/* Sidebar Profile & Nav */
+.sidebar { padding: 20px 0; }
+.widget-header { display: flex; align-items: center; gap: 12px; padding: 0 20px 20px 20px; border-bottom: 1px solid var(--border-color); }
+.widget-header h3 { font-size: 1.1rem; color: var(--text-main); }
+.widget-header p { font-size: 0.85rem; color: var(--text-muted); margin-top: 3px; }
+.nav-menu { list-style: none; padding: 15px 10px 0 10px; }
+.nav-menu li {
+    padding: 12px 15px; margin-bottom: 5px; border-radius: 8px;
+    color: var(--text-muted); font-weight: 600; cursor: pointer;
+    display: flex; align-items: center; gap: 12px; transition: 0.2s;
+}
+.nav-menu li:hover { background-color: #f3f4f6; color: var(--primary-color); }
+.nav-menu li.active { background-color: #eff6ff; color: var(--accent-color); }
+
+/* Trending Section */
+.trending { padding: 20px; }
+.trending-header { display: flex; justify-content: space-between; align-items: center; margin-bottom: 15px; }
+.trending h3 { font-size: 1rem; color: var(--text-main); font-weight: 700; }
+.trending-list { list-style: none; }
+.trending-list li { margin-bottom: 15px; cursor: pointer; }
+.trend-hash { display: block; font-weight: 600; color: var(--primary-color); font-size: 0.95rem; }
+.trend-count { font-size: 0.8rem; color: var(--text-muted); }
+.trending-list li:hover .trend-hash { color: var(--accent-color); text-decoration: underline; }
+
+/* Create Post Box */
+.create-post-box { padding: 20px; margin-bottom: 24px; }
+.create-post-header { display: flex; gap: 15px; margin-bottom: 15px; }
+.create-post-header textarea {
+    flex: 1; border: none; outline: none; resize: none;
+    font-size: 1.1rem; padding-top: 8px; color: var(--text-main); min-height: 60px;
+}
+.create-post-header textarea::placeholder { color: #9ca3af; }
+.post-options {
+    display: flex; justify-content: space-between; align-items: center;
+    border-top: 1px solid var(--border-color); padding-top: 15px;
+}
+.post-toggles { display: flex; gap: 15px; align-items: center; }
+.post-options select {
+    padding: 6px 10px; border-radius: 20px; border: 1px solid var(--border-color);
+    background: #f9fafb; font-weight: 500; font-size: 0.85rem; outline: none; cursor: pointer;
+}
+.toggle-label { font-size: 0.85rem; font-weight: 600; color: var(--text-muted); display: flex; align-items: center; gap: 5px; cursor: pointer; }
+
+/* Post Card */
+.post-card { padding: 20px; margin-bottom: 20px; }
+.post-header { display: flex; align-items: center; gap: 12px; margin-bottom: 15px; }
+.post-header-info { flex: 1; }
+.post-author { font-weight: 700; color: var(--text-main); font-size: 1rem; display: flex; align-items: center; gap: 8px; }
+.post-meta { font-size: 0.8rem; color: var(--text-muted); display: block; margin-top: 2px; }
+.post-content { font-size: 1rem; line-height: 1.5; color: var(--primary-color); margin-bottom: 15px; white-space: pre-wrap; }
+
+/* Badges & Buttons */
+.post-badges { margin-bottom: 15px; }
+.post-badges span { font-size: 0.75rem; padding: 4px 10px; border-radius: 12px; font-weight: 600; margin-right: 8px; border: 1px solid transparent; }
+.badge-category { background-color: #f3f4f6; color: var(--text-muted); border-color: var(--border-color) !important; }
+.badge-help { background-color: #fef2f2 !important; color: #ef4444; border-color: #fecaca !important; }
+
+.follow-btn {
+    background: transparent; border: none; color: var(--accent-color);
+    font-size: 0.85rem; font-weight: 700; cursor: pointer;
+}
+.follow-btn:hover { text-decoration: underline; }
+.follow-btn.following { color: var(--text-muted); }
+
+/* Post Actions (Like/Comment) */
+.post-actions { display: flex; gap: 20px; padding-top: 15px; border-top: 1px solid #f3f4f6; }
+.action-btn { background: transparent; border: none; color: var(--text-muted); display: flex; align-items: center; gap: 6px; font-weight: 600; cursor: pointer; font-size: 0.95rem; }
+.action-btn:hover { color: var(--accent-color); }
+.action-btn.liked { color: #ef4444; }
+
+/* Comments Section */
+.comments-section { margin-top: 15px; border-top: 1px solid #f3f4f6; padding-top: 15px; display: none; }
+.comments-list { max-height: 250px; overflow-y: auto; margin-bottom: 15px; }
+.comment-item { display: flex; gap: 10px; margin-bottom: 12px; }
+.comment-bubble { background: #f3f4f6; padding: 10px 14px; border-radius: 0 16px 16px 16px; font-size: 0.9rem; }
+.comment-author { font-weight: 700; color: var(--text-main); display: block; margin-bottom: 2px; font-size: 0.85rem; }
+.comment-input-area { display: flex; gap: 10px; align-items: center; }
+.comment-input-area .avatar { width: 32px; height: 32px; font-size: 0.9rem; }
+.comment-input-area input {
+    flex: 1; padding: 10px 15px; border: 1px solid var(--border-color);
+    border-radius: 20px; outline: none; font-size: 0.9rem; background: #f9fafb;
+}
+.comment-input-area input:focus { border-color: var(--accent-color); background: #fff; }
+
+/* Delete Post Button */
+.delete-post-btn {
+    background: transparent;
+    border: none;
+    color: #ef4444; /* Red color */
+    font-size: 1.1rem;
+    cursor: pointer;
+    padding: 5px;
+    border-radius: 5px;
+    transition: background 0.2s;
+    opacity: 0.6;
+}
+.delete-post-btn:hover {
+    background: #fef2f2;
+    opacity: 1;
+}

@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CampusLoop - Feed</title>
+    <link rel="stylesheet" href="/css/style.css">
+</head>
+<body>
+
+    <!-- Premium Navbar -->
+    <nav class="navbar">
+        <div class="nav-left">
+            <h2>CampusLoop</h2>
+            <div class="search-bar">
+                <span>🔍</span>
+                <input type="text" placeholder="Search posts, circles, or students...">
+            </div>
+        </div>
+        <div class="nav-links">
+            <div class="nav-user-info">
+                <div class="avatar nav-avatar" id="nav-avatar-initial">S</div>
+                <span id="user-greeting">Loading...</span>
+            </div>
+            <button id="logout-btn" class="secondary-btn">Logout</button>
+        </div>
+    </nav>
+
+    <!-- Main Layout -->
+    <div class="container">
+        
+        <!-- Left Sidebar (Enhanced Profile & Navigation) -->
+        <aside class="sidebar">
+            <div class="user-profile-widget">
+                <div class="widget-header">
+                    <div class="avatar large-avatar" id="widget-avatar-initial">S</div>
+                    <div>
+                        <h3 id="display-username">Student</h3>
+                        <p id="display-course">B.Tech</p>
+                    </div>
+                </div>
+            </div>
+            
+            <ul class="nav-menu">
+                <li class="active"><span class="nav-icon">🏠</span> Home Feed</li>
+                <li><span class="nav-icon">🔥</span> Campus Pulse</li>
+                <li><span class="nav-icon">📚</span> Academic Help</li>
+                <li><span class="nav-icon">💼</span> Opportunities</li>
+                <li><span class="nav-icon">🔖</span> Saved Posts</li>
+            </ul>
+        </aside>
+
+        <!-- Center Feed (Posts) -->
+        <main class="feed-section">
+            <!-- Modern Create Post Box -->
+            <div class="create-post-box">
+                <form id="create-post-form">
+                    <div class="create-post-header">
+                        <div class="avatar" id="create-post-avatar">S</div>
+                        <textarea id="post-content" placeholder="Share a post, ask a question, or announce an event..." required></textarea>
+                    </div>
+                    <div class="post-options">
+                        <div class="post-toggles">
+                            <select id="post-category">
+                                <option value="Discussion">🗣️ Discussion</option>
+                                <option value="Study">📚 Study</option>
+                                <option value="Event">🎉 Event</option>
+                                <option value="Opportunity">💼 Opportunity</option>
+                            </select>
+                            <label class="toggle-label"><input type="checkbox" id="post-anon"> 🕵️ Anonymous</label>
+                            <label class="toggle-label"><input type="checkbox" id="post-help"> 🆘 Help Needed</label>
+                        </div>
+                        <button type="submit" class="primary-btn">Post</button>
+                    </div>
+                </form>
+            </div>
+
+            <!-- Posts Feed Container -->
+            <div id="posts-container">
+                <div class="loading-state">Loading campus feed...</div>
+            </div>
+        </main>
+
+        <!-- Right Sidebar (Trending) -->
+        <aside class="trending">
+            <div class="trending-header">
+                <h3>Trending on Campus</h3>
+                <span class="info-icon">ℹ️</span>
+            </div>
+            <ul class="trending-list">
+                <li>
+                    <span class="trend-hash">#Placements2026</span>
+                    <span class="trend-count">42 posts</span>
+                </li>
+                <li>
+                    <span class="trend-hash">#TechkritiEvent</span>
+                    <span class="trend-count">31 posts</span>
+                </li>
+                <li>
+                    <span class="trend-hash">#Unit1Exams</span>
+                    <span class="trend-count">19 posts</span>
+                </li>
+                <li>
+                    <span class="trend-hash">#DataScience</span>
+                    <span class="trend-count">14 posts</span>
+                </li>
+            </ul>
+        </aside>
+    </div>
+
+    <script src="/js/feed.js"></script>
+</body>
+</html>
